@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="cliniquesuuka" version="4">
+  <OBJECT>
+    <ID name="cliniquesuuka" mc="Standard.Package" uid="9e31f13e-219d-4d33-bdb3-222fe9499a24"/>
+    <PID name="CliniqueSuuka" mc="Standard.Project" uid="7c66bcb0-8a11-44f0-80d1-37da85f8e9e3"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[cliniquesuuka]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

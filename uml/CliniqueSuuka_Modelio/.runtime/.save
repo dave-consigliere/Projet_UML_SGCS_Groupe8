@@ -1,0 +1,9 @@
+#Sun Jun 21 13:43:36 UTC 2026
+org.modelio.app.diagram.editor.OpenedDiagrams0='DCU \u2014 Clinique Suuka' {a5e6c86d-8437-4a71-becb-191823e1fa72} Standard.UseCaseDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams3='DS-03 \u2014 Enregistrer une consultation' {156d541a-1d48-4de8-804f-18534c3d13f9} Standard.SequenceDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams4='DS-04 \u2014 Consulter l'historique m\u00E9dical' {9829adf7-0efa-4564-bf57-bc081a736680} Standard.SequenceDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams1='DS-01 \u2014 G\u00E9rer les dossiers patients' {0ff8bb02-0c3b-4729-9026-973082d0f1a7} Standard.SequenceDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams2='DS-02 \u2014 Planifier un rendez-vous' {7a29bb52-5bef-43f6-b008-357519eb665c} Standard.SequenceDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams7='DC \u2014 Conception \u2014 Clinique Suuka' {f84ae88f-550d-4df8-9b7e-620d2c6bdb65} Standard.ClassDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams5='DS-05 \u2014 G\u00E9rer le personnel m\u00E9dical' {fbc29656-46b9-4056-b5ea-45a0d17a0dc6} Standard.SequenceDiagram
+org.modelio.app.diagram.editor.OpenedDiagrams6='DC \u2014 Analyse \u2014 Clinique Suuka' {9d484947-fd1a-4899-a316-f11bf4dc27c8} Standard.ClassDiagram

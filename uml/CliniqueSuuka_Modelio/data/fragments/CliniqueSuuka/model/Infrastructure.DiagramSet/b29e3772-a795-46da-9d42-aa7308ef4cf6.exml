@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="CliniqueSuuka" version="4">
+  <OBJECT>
+    <ID name="CliniqueSuuka" mc="Infrastructure.DiagramSet" uid="b29e3772-a795-46da-9d42-aa7308ef4cf6"/>
+    <PID name="CliniqueSuuka" mc="Standard.Project" uid="7c66bcb0-8a11-44f0-80d1-37da85f8e9e3"/>
+    <ATTRIBUTES>
+      <ATT name="Name"><![CDATA[CliniqueSuuka]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

@@ -1,0 +1,46 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Analyse" version="4">
+  <OBJECT>
+    <ID name="Analyse" mc="Standard.Package" uid="fbd9afc0-1c28-4230-918a-8da013d4ab36"/>
+    <PID name="CliniqueSuuka" mc="Standard.Project" uid="7c66bcb0-8a11-44f0-80d1-37da85f8e9e3"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[Analyse]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="Interaction" mc="Standard.Interaction" uid="673d3f3b-c95c-4540-8476-bd81ef0ba4d3"/>
+        <COMPID name="Interaction1" mc="Standard.Interaction" uid="024a62c9-7120-4d73-abf8-e2ac587c40c1"/>
+        <COMPID name="Interaction2" mc="Standard.Interaction" uid="290e4290-6a5a-4149-8918-11e6f1275f22"/>
+        <COMPID name="Interaction3" mc="Standard.Interaction" uid="a8b47613-ec75-4aa0-9bb3-a9745afe1865"/>
+        <COMPID name="Interaction4" mc="Standard.Interaction" uid="ec648ad1-14c9-4f00-9afc-15157abc5c17"/>
+      </COMP>
+      <COMP relation="OwnedElement">
+        <COMPID name="Secrétaire médical" mc="Standard.Actor" uid="f896045d-bcdb-4136-888e-48c743b46d2c"/>
+        <COMPID name="Médecin" mc="Standard.Actor" uid="d6cd209e-d4b1-45a1-8cfa-b85c3abb54e6"/>
+        <COMPID name="Administrateur" mc="Standard.Actor" uid="597606e1-fe74-47fc-a055-c4b315d0708a"/>
+        <COMPID name="Gérer les dossiers patients" mc="Standard.UseCase" uid="b3490ee8-c0ab-4cd2-900d-c5c65f85b1be"/>
+        <COMPID name="Planifier un rendez-vous" mc="Standard.UseCase" uid="11490307-94a2-435f-8544-6f24bd5ad7ff"/>
+        <COMPID name="Enregistrer une consultation" mc="Standard.UseCase" uid="b66b53a5-39a1-4c5a-bdf3-0ceb6b84f303"/>
+        <COMPID name="Consulter l'historique médical" mc="Standard.UseCase" uid="718034a4-de4b-468b-b4de-aa920eedf999"/>
+        <COMPID name="Gérer le personnel médical" mc="Standard.UseCase" uid="a16134fb-1609-4a8e-823a-064174e6527e"/>
+        <COMPID name="Patient" mc="Standard.Class" uid="6d418e34-cb29-4bbc-8850-1451292af3f4"/>
+        <COMPID name="RendezVous " mc="Standard.Class" uid="debbaf3e-eee8-4af3-b88b-1ceac1242037"/>
+        <COMPID name="Consultation" mc="Standard.Class" uid="3cf4e7db-2ee4-4936-bcd6-7f69f76f9a21"/>
+        <COMPID name="Prescription" mc="Standard.Class" uid="3c2ba6b3-44e0-4460-beeb-46d5909a8d7d"/>
+        <COMPID name="Medecin" mc="Standard.Class" uid="9b624578-ce76-429d-8ed8-0185383e9f7e"/>
+        <COMPID name="CreneauHoraire" mc="Standard.Class" uid="e45f4716-3900-4b33-b538-0cab9c4e75d0"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="DCU — Clinique Suuka" mc="Standard.UseCaseDiagram" uid="a5e6c86d-8437-4a71-becb-191823e1fa72"/>
+        <COMPID name="DC — Analyse — Clinique Suuka" mc="Standard.ClassDiagram" uid="9d484947-fd1a-4899-a316-f11bf4dc27c8"/>
+        <COMPID name="DC — Conception — Clinique Suuka" mc="Standard.ClassDiagram" uid="f84ae88f-550d-4df8-9b7e-620d2c6bdb65"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

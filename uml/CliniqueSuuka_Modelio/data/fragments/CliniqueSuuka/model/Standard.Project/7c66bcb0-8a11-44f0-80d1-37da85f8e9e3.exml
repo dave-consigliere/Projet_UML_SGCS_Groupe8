@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="CliniqueSuuka" version="4">
+  <OBJECT>
+    <ID name="CliniqueSuuka" mc="Standard.Project" uid="7c66bcb0-8a11-44f0-80d1-37da85f8e9e3"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[CliniqueSuuka]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="cliniquesuuka" mc="Standard.Package" uid="9e31f13e-219d-4d33-bdb3-222fe9499a24"/>
+        <COMPID name="Analyse" mc="Standard.Package" uid="fbd9afc0-1c28-4230-918a-8da013d4ab36"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="CliniqueSuuka" mc="Infrastructure.DiagramSet" uid="b29e3772-a795-46da-9d42-aa7308ef4cf6"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
